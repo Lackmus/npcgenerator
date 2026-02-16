@@ -1,0 +1,21 @@
+<!-- NPCListView.fxml -->
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.NPCControllerDir.NPCListController">
+    <ListView fx:id="npcListView" VBox.vgrow="ALWAYS">
+        <ListView.selectionModel>
+            <SingleSelectionModel />
+        </ListView.selectionModel>
+    </ListView>
+
+    <VBox spacing="10" padding="10">
+        <Label fx:id="descriptionLabel" />
+        <Button text="Edit" onAction="#handleEditButton" />
+        <Button text="Create" onAction="#handleCreateButton" />
+        <Button text="Remove" onAction="#handleRemoveButton" />
+    </VBox>
+</VBox>
